@@ -1,0 +1,19 @@
+name: Security Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  test-ci:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Show files
+        run: ls -la
+
+      - name: CI is working
+        run: echo "CI dang chay OK"
